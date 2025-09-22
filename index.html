@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>South Valley Endeavors</title>
+  <meta name="description" content="Community-minded learning, craft, and food experiences in California’s Central Valley." />
+  <style>
+    :root{
+      --clay:#C76A4A; --slate:#4F6D7A; --olive:#6B7D53; --copper:#B87333; --ivory:#F6F3EA;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Inter,Arial,sans-serif;background:linear-gradient(180deg,var(--ivory),#fff)}
+    header{padding:56px 24px;text-align:center;background:
+      radial-gradient(1200px 400px at 50% -150px, rgba(79,109,122,.25), transparent 60%),
+      linear-gradient(180deg, rgba(107,125,83,.15), transparent 50%);}
+    .brand{display:inline-flex;gap:12px;align-items:center;color:#1b1b1b}
+    .logo{width:40px;height:40px;border-radius:12px;background:
+      conic-gradient(from 210deg,var(--olive),var(--slate) 35%,var(--clay) 70%,var(--copper));
+      box-shadow:0 6px 18px rgba(0,0,0,.15)}
+    h1{margin:.4rem 0 0;font-size:clamp(28px,6vw,48px);line-height:1.05}
+    p.lead{max-width:60ch;margin:12px auto 0;color:#223}
+    .cta{margin:28px auto 0;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+    .btn{padding:12px 18px;border-radius:12px;border:2px solid transparent;font-weight:600;cursor:pointer}
+    .primary{background:var(--olive);color:white}
+    .secondary{border-color:var(--olive);color:var(--olive);background:transparent}
+    main{padding:40px 24px;max-width:1100px;margin:0 auto}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+    .card{background:white;border-radius:16px;padding:20px;box-shadow:0 6px 22px rgba(0,0,0,.08);border:1px solid #eee}
+    .kicker{color:var(--slate);font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:12px}
+    footer{padding:32px 24px;text-align:center;color:#444}
+    a{color:var(--slate);text-decoration:none}
+    a:hover{text-decoration:underline}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <div class="logo"></div>
+      <div>
+        <div class="kicker">South Valley</div>
+        <h1>Endeavors</h1>
+      </div>
+    </div>
+    <p class="lead">Community-minded learning, craft, and food experiences in California’s Central Valley.</p>
+    <div class="cta">
+      <a class="btn primary" href="mailto:hello@southvalleyendeavors.com">Get in touch</a>
+      <a class="btn secondary" href="#updates">See updates</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="grid" id="updates">
+      <article class="card">
+        <div class="kicker">Microschool</div>
+        <h3>South Valley Learning Lab</h3>
+        <p>Hands-on projects, nature-based learning, and community service. Enrollment interest list opening soon.</p>
+      </article>
+      <article class="card">
+        <div class="kicker">Food</div>
+        <h3>Spilljoy Coffee & Baked Goods</h3>
+        <p>Pop-ups, picnic boxes, and seasonal menus—locally sourced where possible.</p>
+      </article>
+      <article class="card">
+        <div class="kicker">Events</div>
+        <h3>Workshops & Retreats</h3>
+        <p>Craft, garden, and family learning events. Private bookings available.</p>
+      </article>
+      <article class="card">
+        <div class="kicker">Contact</div>
+        <h3>Partner with Us</h3>
+        <p>Vendors, educators, and farms—let’s collaborate. Email <a href="mailto:hello@southvalleyendeavors.com">hello@southvalleyendeavors.com</a>.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer>© <span id="y"></span> South Valley Endeavors • Visalia, CA</footer>
+  <script>document.getElementById('y').textContent = new Date().getFullYear()</script>
+</body>
+</html>
